@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="gold" x1="12" y1="4" x2="53" y2="60" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#fff8db"/><stop offset=".6" stop-color="#f7cf85"/><stop offset="1" stop-color="#ce9145"/>
+    </linearGradient>
+    <path id="ray" d="M32 1l4 20-4 6-4-6z" fill="url(#gold)"/>
+    <path id="twig" d="M11 11l17 17m-15-8 6 1 1-8m-2 13 6-1 2-7"/>
+  </defs>
+  <use href="#ray"/><use href="#ray" transform="rotate(90 32 32)"/>
+  <use href="#ray" transform="rotate(180 32 32)"/><use href="#ray" transform="rotate(270 32 32)"/>
+  <g stroke="url(#gold)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <use href="#twig"/><use href="#twig" transform="rotate(90 32 32)"/>
+    <use href="#twig" transform="rotate(180 32 32)"/><use href="#twig" transform="rotate(270 32 32)"/>
+    <path d="M32 24l8 8-8 8-8-8z"/>
+  </g>
+  <circle cx="32" cy="32" r="3" fill="#ffefbf"/>
+</svg>
